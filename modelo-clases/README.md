@@ -1,6 +1,6 @@
 # Trabajo Práctico 1 - Modelo de Clases y Sistemas
 
-![Modelo de Sistemas](./Trabajo%20Pr%C3%A1ctico%201%20-%20Modelo%20de%20Sistemas%20V3.png)
+<img src="./Trabajo Practico 1 - Modelo de Sistemas V3.png" alt="Modelo de Sistemas">
 
 ## Desarrollo de Métodos
 
